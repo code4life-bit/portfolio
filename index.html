@@ -1,76 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
 </head>
 <body>
-  <!-- ===== Header / Navbar ===== -->
-  <header>
-    <nav>
-      <h1>Your Name</h1>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">NP</div>
+            <div class="nav-links">
+                <a href="#hero">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+            </div>
+        </nav>
+    </header>
 
-  <!-- ===== Home Section ===== -->
-  <section id="home" class="hero">
-    <h2>Hello, I'm <span>Your Name</span></h2>
-    <p>Aspiring Developer | Cybersecurity Enthusiast</p>
-    <a href="#projects" class="btn">View My Work</a>
-  </section>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-img">💻</div>
+            <h1>Navya Prasad</h1>
+            <p class="tagline">Full Stack Developer & AI Enthusiast</p>
+            <p>Passionate software developer with expertise in web technologies, machine learning, and creating innovative solutions. Currently exploring the intersection of AI and web development to build impactful applications.</p>
+            <div class="social-links">
+                <a href="mailto:navyaprasadofficial@gmail.com">📧 Email</a>
+                <a href="https://www.linkedin.com/in/navya-prasad/" target="_blank">💼 LinkedIn</a>
+                <a href="https://github.com/code4life-bit" target="_blank">💻 GitHub</a>
+            </div>
+        </div>
+    </section>
 
-  <!-- ===== About Section ===== -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      Write a short introduction about yourself here. Mention your skills,
-      career goals, and what kind of projects you enjoy building.
-    </p>
-  </section>
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Front-End Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Back-End & Database</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Cloud Computing</span>
+                        <span class="skill-tag">DevOps</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Specialized Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Cybersecurity</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Team Management</span>
+                        <span class="skill-tag">Project Management</span>
+                        <span class="skill-tag">Technical Writing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <!-- ===== Projects Section ===== -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project-container">
-      <div class="project-card">
-        <h3>Portfolio Website</h3>
-        <p>A responsive personal portfolio website.</p>
-        <a href="https://github.com/yourusername/portfolio" target="_blank">GitHub Repo</a>
-      </div>
-      <!-- Add more project cards here -->
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-wrapper">
+                <div class="projects-carousel" id="projectsCarousel">
+                    <!-- Project 1: Moredle -->
+                    <div class="project-card">
+                        <h3>Moredle</h3>
+                        <p>A multiplayer twist on the classic Wordle game, allowing friends to compete in real-time word-guessing challenges with interactive gameplay and live leaderboards.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">WebSocket</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Summize -->
+                    <div class="project-card">
+                        <h3>Summize</h3>
+                        <p>An intelligent PDF summarization tool that uses AI to extract key insights from lengthy documents, helping users save time and focus on what matters most.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Machine Learning</span>
+                            <span class="tech-badge">NLP</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: SnapOrder -->
+                    <div class="project-card">
+                        <h3>SnapOrder</h3>
+                        <p>A comprehensive cafeteria management platform similar to Hungerbox, streamlining food ordering, payment processing, and inventory management for campus dining.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Lovebot -->
+                    <div class="project-card">
+                        <h3>Lovebot</h3>
+                        <p>A personalized AI companion that provides meaningful conversations, emotional support, and adaptive interactions using advanced natural language processing.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">AI/ML</span>
+                            <span class="tech-badge">NLP</span>
+                        </div>
+                    </div>
+
+                    <!-- Add more projects by copying the project-card div above -->
+                </div>
+            </div>
+            
+            <!-- Carousel Navigation -->
+            <div class="carousel-nav">
+                <button class="carousel-btn" id="prevBtn">←</button>
+                <div class="carousel-indicators" id="indicators"></div>
+                <button class="carousel-btn" id="nextBtn">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Recognition</h2>
+            <div class="achievements-grid">
+                <a href="https://signalprocessingsociety.org/community-involvement/scholarship-program" target="_blank" class="achievement-card">
+                    <h3>🏆 SPS Scholarship Winner</h3>
+                    <p>IEEE Signal Processing Society - 2023</p>
+                </a>
+                <a href="https://2023.ieeeicip.org/" target="_blank" class="achievement-card">
+                    <h3>🥇 First Prize - ICIP 2023</h3>
+                    <p>5-Minute Thesis Competition, International Conference on Image Processing, Kuala Lumpur</p>
+                </a>
+                <div class="achievement-card">
+                    <h3>💼 Machine Learning Internship</h3>
+                    <p>NEST Cyber Campus - Technical Skills Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume-section">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <a href="Resume.pdf" class="resume-btn" download>📄 Download Resume</a>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div style="text-align: center;">
+                <p style="font-size: 18px; margin-bottom: 30px; color: var(--text-secondary-light);">Feel free to reach out for collaborations, opportunities, or just a friendly chat!</p>
+                <div class="social-links">
+                    <a href="mailto:navyaprasadofficial@gmail.com">📧 Email Me</a>
+                    <a href="https://www.linkedin.com/in/navya-prasad/" target="_blank">💼 LinkedIn</a>
+                    <a href="https://github.com/code4life-bit" target="_blank">💻 GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Navya Prasad. Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" id="scrollTopBtn">
+        ↑
     </div>
-  </section>
 
-  <!-- ===== Contact Section ===== -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <form id="contact-form">
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <textarea name="message" placeholder="Your Message" required></textarea>
-      <button type="submit">Send</button>
-    </form>
+    <script src="script.js"></script>
 
-    <div class="social-links">
-      <a href="mailto:youremail@example.com">📧 Email</a>
-      <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">🔗 LinkedIn</a>
-      <a href="https://github.com/yourusername" target="_blank">💻 GitHub</a>
-    </div>
-  </section>
-
-  <!-- ===== Footer ===== -->
-  <footer>
-    <p>© 2025 Your Name. All Rights Reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
